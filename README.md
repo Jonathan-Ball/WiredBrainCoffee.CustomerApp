@@ -2,7 +2,7 @@
 
 Serving coffee is one thing, keeping track of your customers is another!
 
-This coffee customer application is written using the UWP and stores the data in a local JSON file.
+This coffee customer application is written using UWP and stores the data in a local JSON file.
 
 Using:
 
